@@ -14,8 +14,7 @@ This portfolio showcases independently completed IT homelabs and practical exerc
 - Google IT Support Professional Certificate
 - AWS Certified Cloud Practitioner
 - Microsoft Azure Fundamentals (AZ-900)
-- Microsoft 365 Fundamentals (MS-900)
-- Microsoft Security, Compliance, and Identity Fundamentals (SC-900)
+
 
 ## Technical Projects
 
