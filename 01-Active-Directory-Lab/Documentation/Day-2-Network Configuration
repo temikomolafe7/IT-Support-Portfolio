@@ -1,0 +1,35 @@
+
+## Day 2: Network Configuration and Server Preparation
+
+### Objectives
+Configure DC01 with a dedicated virtual network and static IPv4 address in preparation for Active Directory deployment.
+
+### Network Configuration
+- Virtual Network: AD-Lab-Network
+- Network Type: VirtualBox NAT Network
+- IPv4 Address: 192.168.10.10
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 192.168.10.1
+- Temporary DNS Server: 1.1.1.1
+- DHCP: Disabled
+
+### Security and Maintenance
+- Reviewed Windows Defender Firewall profiles.
+- Verified firewall status and default traffic policies.
+- Checked for and installed available Windows Server updates.
+- Created a VirtualBox snapshot of the configured server.
+
+### Verification
+- Verified static IP configuration using ipconfig.
+- Tested gateway connectivity using ping.
+- Tested external connectivity using ping.
+- Verified DNS resolution using nslookup and Resolve-DnsName.
+
+### Results
+Successfully configured a static network environment
+for the Windows Server virtual machine and prepared
+DC01 for Active Directory Domain Services deployment.
+
+### Evidence
+See Screenshots/Day-2 for configuration and
+network connectivity verification.
