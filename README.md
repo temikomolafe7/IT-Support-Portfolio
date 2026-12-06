@@ -55,4 +55,4 @@ Status: Planned
 
 LinkedIn: www.linkedin.com/in/temi-komolafe-15a655345
 
-Email: [Insert Professional Email]
+Email: temikomolafe7@gmail.com
